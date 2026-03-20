@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria&display=swap');
+
+body{
+    font-family: "Alexandria", sans-serif;
+    font-optical-sizing: auto; 
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 40px 0;
+    line-height: 1.6;
+    color: #141313;
+    background-color: black;
+}
+
+.folha{
+    max-width: 850px;
+    margin: auto;
+    padding: 60px 80px;
+    background-color: white;
+}
+
+/* Nome */
+h1{
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 1px;
+}
+
+/* Linhas */
+hr{
+    border: none;
+    height: 2px;
+    background-color: #141313;
+    margin: 10px 0;
+}
+
+/* Seções */
+h2{
+    color: #151516;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+h3{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: normal;
+    margin: 5px 0 10px 8px;
+}
+/*Ajustando a parte de contatos*/
+.contatos p{
+    text-align: center; /* centraliza tudo */
+    margin-top: 0; /* aproxima do nome */
+}
+
+.endereçoemail{
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.links{
+    font-size: 16px;
+    margin: 0;
+}
+
+.links a{
+    color: black;
+    text-decoration: underline;
+}
+
+.links a:hover{
+    color: rgb(236, 128, 207);
+}
+
+/* Links */
+a{
+    text-decoration: none;
+    color: #292627;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: rgb(236, 128, 207);
+}
+
+/* Texto */
+p{
+    margin-top: 10px;
+    text-align: justify;
+}
+
+/* Habilidades */
+strong{
+    color: #000;
+}
+
+/* Lista de projetos */
+.sublinhado{
+    text-decoration: underline;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+li{
+    margin-bottom: 10px;
+}
